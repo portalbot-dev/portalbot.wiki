@@ -59,3 +59,7 @@ Make sure you write down or copy and paste them into a notepad as you will need 
 5.  Enter the Telegram api and userID into the settings page of the bot:
 
 ![Telegram-setup](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20133934.png)
+
+6. Setup the new instance now with the key and secret from your exchange!
+
+![Instance Setup](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20135619.png)
