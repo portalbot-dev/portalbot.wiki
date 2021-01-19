@@ -17,7 +17,7 @@ A few features of the bot include:
 13. Most bots depend on alerts from Tradingview but with Portalbot you don't need to worry about that as the bot imports the charts and runs the algorithm from within so no need to spend extra money on an expensive Tradingview subscription
 14. Future exchanges coming near you!  More exchanges will be deployed each quarter with 5 currently supported 👍 
 Bitmex, Binance spot, Binance Futures, BitMEX Testnet, and Binance USA.
-15. 
+15. Mobile responsive site - you can use either Telegram to watch trades or if you need greater control the site can be brought up on any device and any operating system that has a browser
 
 
 Setting up Portalbot requires a few things:
