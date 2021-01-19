@@ -67,3 +67,19 @@ Make sure you write down or copy and paste them into a notepad as you will need 
 7. Change your mind about an exchange?  Then you need to delete the instance. Again hit save once you remove.
 
 ![Remove instance](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20140710.png)
+
+
+### Advanced Settings
+
+8. Injector is there to customize your settings such as:
+   a. Risk %
+   b. Leverage
+   c. Stop Loss 
+   d. Ema values of the strategy
+   e. Timeframe
+
+If you have your own values go right ahead and change it
+
+![Injector settings](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20141058.png)
+
+9. 
