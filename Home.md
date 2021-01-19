@@ -1,5 +1,8 @@
 Welcome to the Portalbot wiki!
 
+![portalbot](https://github.com/portalbot-dev/portalbot/blob/main/Wallpaper.jpg)
+
+
 This wiki is designed to help you understand the bot better and how you can maximize your profits.
 A few features of the bot include:
 1. Automatic trading based on a trading algorithm that is proven successful over many years that is still used today by many professional traders in the world today
