@@ -31,5 +31,12 @@ Telegram is basically a messaging app on both iphone and Android where you can t
 We've tied this ability to integrate a messaging solution directly into the bot.
 
 In order to get Telegram working with the bot however you must follow these procedures.
-1. Please follow the following link 
-[Telegram setup](https://www.siteguarding.com/en/how-to-get-telegram-bot-api-token)
+1. Please follow the following link:
+
+[Telegram API Token Retrieval](https://www.siteguarding.com/en/how-to-get-telegram-bot-api-token)
+
+2. Write down the api token or cut and paste it into a notebook as you will need this later.
+
+3.  Next you must get the userID from another bot 
+The following link shows how to get this:
+[USERID Retrieval](https://support.bigonechina.com/hc/en-us/articles/360008014894-How-to-get-the-Telegram-user-ID-)
