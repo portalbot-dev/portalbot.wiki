@@ -56,10 +56,14 @@ For Binance
 
 Make sure you write down or copy and paste them into a notepad as you will need them later.
 
-5.  Enter the Telegram api and userID into the settings page of the bot:
+5.  Enter the Telegram api and userID into the settings page of the bot: Hit save then test to see if its successful.
 
 ![Telegram-setup](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20133934.png)
 
-6. Setup the new instance now with the key and secret from your exchange!
+6. Setup the new instance now with the key and secret from your exchange! Don't forget to save
 
 ![Instance Setup](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20135619.png)
+
+7. Change your mind about an exchange?  Then you need to delete the instance.
+
+![Remove instance](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20140710.png)
