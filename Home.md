@@ -26,8 +26,9 @@ Setting up Portalbot requires a few things:
 2. A telegram token and userID
 3. An api and secret from one of the 5 exchanges currently supported
 
+Register at the login screen if you haven't done so and verify the email.
 I imagine everyone has an email address so we will skip to #2. 
-Telegram is basically a messaging app on both iphone and Android where you can talk and chat with friends 
+Telegram is basically a messaging app on both iPhone and Android where you can talk and chat with friends 
 We've tied this ability to integrate a messaging solution directly into the bot.
 
 In order to get Telegram working with the bot however you must follow these procedures.
@@ -51,3 +52,9 @@ For BitMEX
 For Binance
 
 [Binance API Instructions](https://www.binance.com/en/support/faq/360002502072-How-to-create-API)
+
+
+Make sure you write down or copy and paste them into a notepad as you will need them later.
+
+5.  Enter the Telegram api and userID into the settings page of the bot
+![Telegram-setup](https://drive.google.com/drive/folders/10WC1pPaM4Z4uNAa9ftaI-hMsDQwEk5-I?usp=sharing)
