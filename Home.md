@@ -39,4 +39,11 @@ In order to get Telegram working with the bot however you must follow these proc
 
 3.  Next you must get the userID from another bot 
 The following link shows how to get this:
+
 [USERID Retrieval](https://support.bigonechina.com/hc/en-us/articles/360008014894-How-to-get-the-Telegram-user-ID-)
+
+4. Finally the api and secrets are pretty much the same on all exchanges:
+
+[BitMEX API Instructions](https://aivia.io/blog/en/how-to-get-an-api-key-on-bitmex-
+
+exchange/#:~:text=To%20create%20an%20API%20key,click%20on%20Create%20API%20Key.&text=After%20clicking%20Create%20API%20Key,API%20key%20and%20Secret%20key.)
