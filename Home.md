@@ -25,3 +25,11 @@ Setting up Portalbot requires a few things:
 1. An email address
 2. A telegram token and userID
 3. An api and secret from one of the 5 exchanges currently supported
+
+I imagine everyone has an email address so we will skip to #2. 
+Telegram is basically a messaging app on both iphone and Android where you can talk and chat with friends 
+We've tied this ability to integrate a messaging solution directly into the bot.
+
+In order to get Telegram working with the bot however you must follow these procedures.
+1. Please follow the following link 
+[Telegram setup](https://www.siteguarding.com/en/how-to-get-telegram-bot-api-token)
