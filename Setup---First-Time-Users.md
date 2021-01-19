@@ -31,6 +31,7 @@ Setting up Portalbot requires a few things:
 
 Register at the login screen if you haven't done so and verify the email.
 I imagine everyone has an email address so we will skip to #2. 
+
 Telegram is basically a messaging app on both iPhone and Android where you can talk and chat with friends 
 We've tied this ability to integrate a messaging solution directly into the bot.
 
