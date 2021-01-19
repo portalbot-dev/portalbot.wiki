@@ -58,4 +58,4 @@ Make sure you write down or copy and paste them into a notepad as you will need 
 
 5.  Enter the Telegram api and userID into the settings page of the bot:
 
-[Telegram-setup](https://drive.google.com/drive/folders/10WC1pPaM4Z4uNAa9ftaI-hMsDQwEk5-I?usp=sharing)
+![](https://drive.google.com/drive/folders/10WC1pPaM4Z4uNAa9ftaI-hMsDQwEk5-I?usp=sharing)
