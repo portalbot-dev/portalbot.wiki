@@ -85,3 +85,7 @@ If you have your own values go right ahead and change it
 9. Whitelist is exactly what it means.  If you want to trade a pair, it must be included in the whitelist or else the bot will not trade it!
 
 ![whitelist](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20141244.png)
+
+10. Overrides allow you to block the backtester.  The backtester runs every week and changes values according to results.  If you dont want your own custom ema values to be changed, place the pairs into the override container
+
+![overrides](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20141437.png)
