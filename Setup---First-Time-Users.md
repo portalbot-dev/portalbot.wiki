@@ -5,7 +5,7 @@ Welcome to the Portalbot wiki!
 
 This wiki is designed to help you understand the bot better and how you can maximize your profits.
 A few features of the bot include:
-1. Automatic trading based on a trading algorithm that is proven successful over many years that is still used today by many professional traders in the world today
+1. Automatic trading based on a trading algorithm that is proven successful over many years that is still used today by many professional traders in the world today.  Yes, you just need to setup your apis and the bot does all the trading for you with just minor input which we'll discuss.
 2. Automatic position sizing based on your risk % (you choose) and your stop loss (you choose) to make sure you dont get carried away and oversize your position which is a mistake made by many new retail traders 
 3. Interactive Tradingview chart which can be used to visualize your trades 
 4. Telegram bot which alerts you of entering and exiting the trade as well as manually closing them or moving stops if needed
