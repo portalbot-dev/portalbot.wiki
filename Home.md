@@ -1,0 +1,27 @@
+Welcome to the Portalbot wiki!
+
+This wiki is designed to help you understand the bot better and how you can maximize your profits.
+A few features of the bot include:
+1. Automatic trading based on a trading algorithm that is proven successful over many years that is still used today by many professional traders in the world today
+2. Automatic position sizing based on your risk % (you choose) and your stop loss (you choose) to make sure you dont get carried away and oversize your position which is a mistake made by many new retail traders 
+3. Interactive Tradingview chart which can be used to visualize your trades 
+4. Telegram bot which alerts you of entering and exiting the trade as well as manually closing them or moving stops if needed
+5. Sentiment data which is pulling data from many sources which many top traders in crypto today use
+6. Ability to override the bot - not satisfied with the current settings?  Change your risk and leverage as well as your strategy whenever you deem necessary
+7. Portfolio management - see how your trades go in terms of pnl daily, weekly and total statistics
+8. Integrated backtesting - the bot is hooked up to a backtester which runs weekly so you can guarantee your bot is on the most profitable setting
+9. Whitelisting - Don't like to trade a certain pair?  You don't have to. With whitelists at your disposal you can trade your favorite pairs
+10. Top 100 Coinmarketcap - BOT is designed to trade any alts that are in the top 100 Coinmarketcap rankings across all available exchanges 
+11. Retry strategy - ever wondered why price stops you out and then goes back to your original entry and even goes on a run?  With retry this makes it possible to get back into a trade
+12. Control your trades with stop loss strategies - move stop loss to breakeven, set a trailing stop, or even set the stop to the last candle close...you can even move the stop percentages up from where it was to the current price which takes profit to another level!
+13. Most bots depend on alerts from Tradingview but with Portalbot you don't need to worry about that as the bot imports the charts and runs the algorithm from within so no need to spend extra money on an expensive Tradingview subscription
+14. Future exchanges coming near you!  More exchanges will be deployed each quarter with 5 currently supported 👍 
+Bitmex, Binance spot, Binance Futures, BitMEX Testnet, and Binance USA.
+15. 
+
+
+Setting up Portalbot requires a few things:
+
+1. An email address
+2. A telegram token and userID
+3. An api and secret from one of the 5 exchanges currently supported
