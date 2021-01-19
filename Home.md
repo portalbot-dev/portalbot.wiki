@@ -82,4 +82,6 @@ If you have your own values go right ahead and change it
 
 ![Injector settings](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20141058.png)
 
-9. 
+9. Whitelist is exactly what it means.  If you want to trade a pair, it must be included in the whitelist or else the bot will not trade it!
+
+![whitelist](https://github.com/portalbot-dev/portalbot/blob/main/Screenshot%202021-01-19%20141244.png)
