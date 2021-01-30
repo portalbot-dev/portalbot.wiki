@@ -40,7 +40,7 @@ In order to get Telegram working with the bot however you must follow these proc
 
 [Telegram API Token Retrieval](https://www.siteguarding.com/en/how-to-get-telegram-bot-api-token)
 
-2. Write down the api token or cut and paste it into a notebook as you will need this later.
+2. Cut and paste it into notepad as you will need this later.
 
 3.  Next you must get the userID from another bot 
 The following link shows how to get this:
